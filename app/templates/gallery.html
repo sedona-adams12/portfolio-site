@@ -1,6 +1,8 @@
+<!-- Gallery page -->
 {% extends "base.html" %}
 {% block content %}
 <h1>Release gallery</h1>
+<p>Enter a GitHub repository as owner/name, and its latest release becomes a one-of-a-kind artwork: the same version always creates the same design.</p>
 <form method="post">
 <input name="repo" placeholder="fastapi/fastapi" aria-label="Repository" maxlength="100" required>
 <button>Add artwork</button>
