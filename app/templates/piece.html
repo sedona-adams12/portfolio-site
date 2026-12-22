@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ r.repo }}</h1>
+<div class="single">{{ art|safe }}</div>
+<p>Version {{ r.version }}, released {{ r.date }}</p>
+<p><a href="/gallery">Back to the gallery</a></p>
+{% endblock %}

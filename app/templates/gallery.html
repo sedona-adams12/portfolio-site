@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Release gallery</h1>
+<form method="post">
+<input name="repo" placeholder="fastapi/fastapi" aria-label="Repository" maxlength="100" required>
+<button>Add artwork</button>
+</form>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<div class="wall">
+{% for r, art in works %}
+<a href="/gallery/{{ r.id }}">{{ art|safe }}<span>{{ r.repo }} {{ r.version }}</span></a>
+{% else %}<p>No artwork yet. Add a repository to hang the first piece.</p>
+{% endfor %}
+</div>
+{% endblock %}

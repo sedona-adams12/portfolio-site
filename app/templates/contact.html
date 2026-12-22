@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Say hello</h1>
+<p><a href="mailto:adamssedona@gmail.com">adamssedona@gmail.com</a></p>
+<p><a href="https://github.com/sedona-adams12">GitHub</a></p>
+<p><a href="https://linkedin.com/in/sedona-adams">LinkedIn</a></p>
+{% if sent %}<p role="status">Message saved. Thank you.</p>{% endif %}
+<form method="post">
+<input type="email" name="email" placeholder="Your email" aria-label="Your email" maxlength="200" required>
+<textarea name="body" placeholder="Message" aria-label="Message" maxlength="2000" required></textarea>
+<button>Send message</button>
+</form>
+{% endblock %}
