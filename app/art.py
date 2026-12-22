@@ -1,7 +1,6 @@
 import random
 
-COLORS = ["#d1495b", "#edae49", "#00798c", "#30638e", "#2b2d42"]
-
+COLORS = ["#4A1A33", "#8C1D3B", "#A94A60", "#E8A5AE"]
 
 def make_svg(seed):
     """The same seed always produces the same picture."""

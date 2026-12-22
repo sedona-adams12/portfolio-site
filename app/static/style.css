@@ -1,14 +1,21 @@
-body { margin: 0; background: #1f4a4f; color: #f3f1ea; font: 18px/1.6 Karla, sans-serif; }
+:root {
+  --blush: #F4DADA;
+  --strawberry: #E8A5AE;
+  --rosewood: #A94A60;
+  --cranberry: #8C1D3B;
+  --plum: #4A1A33;
+}
+body { margin: 0; background: var(--blush); color: var(--plum); font: 18px/1.6 Karla, sans-serif; }
 nav, main { max-width: 860px; margin: auto; padding: 24px; }
 nav { display: flex; flex-wrap: wrap; gap: 24px; }
-a { color: #ffd27a; }
+a { color: var(--cranberry); }
 h1, h2 { font-family: "Bodoni Moda", serif; font-style: italic; line-height: 1.1; }
 h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); }
 form { display: flex; flex-wrap: wrap; gap: 8px; }
-input, textarea, button { font: inherit; padding: 10px; border: 1px solid #f3f1ea; background: transparent; color: inherit; }
+input, textarea, button { font: inherit; padding: 10px; border: 1px solid var(--rosewood); background: transparent; color: inherit; }
 textarea { width: 100%; min-height: 140px; }
-button { background: #f3f1ea; color: #1f4a4f; cursor: pointer; }
+button { background: var(--cranberry); color: var(--blush); cursor: pointer; }
 .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 32px; margin-top: 40px; }
-svg { width: 100%; box-sizing: border-box; background: #f3f1ea; border: 10px solid #15282b; padding: 16px; }
+svg { width: 100%; box-sizing: border-box; background: #FFF7F6; border: 10px solid var(--plum); padding: 16px; }
 .wall span { display: block; overflow-wrap: anywhere; }
 .single { max-width: 420px; }
