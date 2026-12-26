@@ -46,3 +46,22 @@ svg { width: 100%; box-sizing: border-box; background: #FFF7F6; border: 10px sol
 
 /* Single artwork page */
 .single { max-width: 420px; }
+/* Polka dot background */
+body { background-image: radial-gradient(var(--strawberry) 3px, transparent 4px); background-size: 28px 28px; }
+
+
+/* "Read the code" buttons */
+main p > a[href^="https://github.com/sedona-adams12/"] {
+  display: inline-block;
+  padding: 6px 18px;
+  border: 2px solid var(--cranberry);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: 0.2s;
+}
+main p > a[href^="https://github.com/sedona-adams12/"]::after { content: " →"; }
+main p > a[href^="https://github.com/sedona-adams12/"]:hover {
+  background: var(--cranberry);
+  color: var(--blush);
+}
