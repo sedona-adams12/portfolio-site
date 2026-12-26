@@ -19,3 +19,21 @@ button { background: var(--cranberry); color: var(--blush); cursor: pointer; }
 svg { width: 100%; box-sizing: border-box; background: #FFF7F6; border: 10px solid var(--plum); padding: 16px; }
 .wall span { display: block; overflow-wrap: anywhere; }
 .single { max-width: 420px; }
+
+
+/* Updated cleaner look */
+nav { justify-content: center; border-bottom: 1px solid var(--strawberry); }
+nav a { text-decoration: none; color: var(--plum); padding: 4px 0; border-bottom: 2px solid transparent; }
+nav a:hover, nav a:focus-visible { border-bottom-color: var(--cranberry); }
+
+h1 { color: var(--cranberry); margin: 32px 0 16px; }
+h2 { border-top: 1px solid var(--strawberry); padding-top: 32px; margin: 32px 0 8px; }
+main p { max-width: 65ch; }
+main a { text-underline-offset: 4px; }
+
+input, textarea, button { border-radius: 8px; }
+button:hover { background: var(--plum); }
+
+.wall a { text-decoration: none; transition: transform 0.2s; }
+.wall a:hover { transform: translateY(-6px); }
+svg { border-radius: 4px; box-shadow: 0 12px 24px #4A1A3333; }
