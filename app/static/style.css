@@ -1,3 +1,4 @@
+/* Color palette*/
 :root {
   --blush: #F4DADA;
   --strawberry: #E8A5AE;
@@ -5,35 +6,43 @@
   --cranberry: #8C1D3B;
   --plum: #4A1A33;
 }
+
+/* Whole page */
 body { margin: 0; background: var(--blush); color: var(--plum); font: 18px/1.6 Karla, sans-serif; }
-nav, main { max-width: 860px; margin: auto; padding: 24px; }
-nav { display: flex; flex-wrap: wrap; gap: 24px; }
-a { color: var(--cranberry); }
-h1, h2 { font-family: "Bodoni Moda", serif; font-style: italic; line-height: 1.1; }
-h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); }
+
+/* Menu bar */
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; padding: 20px; background: var(--plum); }
+nav a { color: var(--blush); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+/* Main content*/
+main { max-width: 760px; margin: 32px auto; padding: 32px; background: #FFF7F6; border-radius: 16px; box-shadow: 0 16px 40px #4A1A3322; }
+
+/* Links */
+a { color: var(--cranberry); text-underline-offset: 4px; }
+
+/* Headings */
+h1, h2 { font-family: "Bodoni Moda", serif; font-style: italic; line-height: 1.1; color: var(--cranberry); }
+h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); margin-top: 0; }  /* grows with screen width */
+h2 { border-top: 1px solid var(--strawberry); padding-top: 32px; }  /* divider line */
+
+/* Forms */
 form { display: flex; flex-wrap: wrap; gap: 8px; }
-input, textarea, button { font: inherit; padding: 10px; border: 1px solid var(--rosewood); background: transparent; color: inherit; }
+input, textarea, button { font: inherit; padding: 10px 14px; border: 1px solid var(--rosewood); border-radius: 8px; background: transparent; color: inherit; }
 textarea { width: 100%; min-height: 140px; }
 button { background: var(--cranberry); color: var(--blush); cursor: pointer; }
-.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 32px; margin-top: 40px; }
-svg { width: 100%; box-sizing: border-box; background: #FFF7F6; border: 10px solid var(--plum); padding: 16px; }
-.wall span { display: block; overflow-wrap: anywhere; }
-.single { max-width: 420px; }
-
-
-/* Updated cleaner look */
-nav { justify-content: center; border-bottom: 1px solid var(--strawberry); }
-nav a { text-decoration: none; color: var(--plum); padding: 4px 0; border-bottom: 2px solid transparent; }
-nav a:hover, nav a:focus-visible { border-bottom-color: var(--cranberry); }
-
-h1 { color: var(--cranberry); margin: 32px 0 16px; }
-h2 { border-top: 1px solid var(--strawberry); padding-top: 32px; margin: 32px 0 8px; }
-main p { max-width: 65ch; }
-main a { text-underline-offset: 4px; }
-
-input, textarea, button { border-radius: 8px; }
 button:hover { background: var(--plum); }
 
-.wall a { text-decoration: none; transition: transform 0.2s; }
-.wall a:hover { transform: translateY(-6px); }
-svg { border-radius: 4px; box-shadow: 0 12px 24px #4A1A3333; }
+/* Spotify player */
+iframe { max-width: 100%; }
+
+/* Gallery */
+.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 32px; margin-top: 40px; }
+.wall span { display: block; overflow-wrap: anywhere; }  /* wraps long names */
+.wall a:hover svg { transform: translateY(-6px); }  /* art lifts on hover */
+
+/* Artwork frame */
+svg { width: 100%; box-sizing: border-box; background: #FFF7F6; border: 10px solid var(--plum); padding: 16px; transition: transform 0.2s; }
+
+/* Single artwork page */
+.single { max-width: 420px; }
