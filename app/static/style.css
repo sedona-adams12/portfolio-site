@@ -65,3 +65,35 @@ main p > a[href^="https://github.com/sedona-adams12/"]:hover {
   background: var(--cranberry);
   color: var(--blush);
 }
+
+
+/* "See my projects" button */
+main p > a[href="/projects"] {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 900px;
+  background: var(--cranberry);
+  color: var(--blush);
+  text-decoration: none;
+  transition: 0.2s;
+}
+main p > a[href="/projects"]:hover {
+  background: var(--plum);
+  transform: translateY(-2px);
+}
+
+
+/* Contact buttons */
+.socials { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+.socials a {
+  padding: 10px 24px;
+  border: 2px solid var(--cranberry);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.socials a:hover {
+  background: var(--cranberry);
+  color: var(--blush);
+  transform: translateY(-2px);
+}
